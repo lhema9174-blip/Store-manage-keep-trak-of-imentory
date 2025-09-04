@@ -1,1 +1,1 @@
-# Store-manage-keep-trak-of-imentory
+# Store-manage-keep-track-of-inventory
